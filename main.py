@@ -22,7 +22,7 @@ def main():
         if choice == "1":
             ejercicio_a() # lista simplemente ligada con cada dígito del número leído
         elif choice == "2":
-            ejercicio_b()  # lista doblemente ligada con números primos
+            ejercicio_b()  # lista doblemente ligada con números perfectos
         elif choice == "3":
             print("Saliendo del programa. ¡Hasta luego!")
             break
